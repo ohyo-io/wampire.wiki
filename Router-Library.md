@@ -1,6 +1,3 @@
-# API Reference
-[![GoDoc](https://godoc.org/github.com/ohyo-io/wampire?status.svg)](https://godoc.org/github.com/ohyo-io/wampire/router)
-
 # Creating a WAMP router with wampire
 
 Here is a router that serves websocket clients: https://github.com/ohyo-io/wampire/blob/master/examples/simple/server.go
@@ -34,7 +31,7 @@ its [configuration file](https://github.com/ohyo-io/wampire/blob/master/wampire/
 
 Then the configuration is passed to `wampire.NewRouter()` to create an instance of the router.  
 The second argument passed to the router is any logger instance that implements 
-the [StdLog](https://godoc.org/github.com/ohyo-io/wampire/stdlog#StdLog) interface.  
+the [StdLog](https://docs.rs/wampire/0.1.1/wampire/stdlog#StdLog) interface.  
 If `nil`, then the router logs to stdout.  After checking for errors, the `defer nxr.Close()` 
 closes the router at function exit.
 
@@ -52,8 +49,8 @@ if err != nil {
 
 `NewWebsocketServer` takes a router instance and creates a new websocket server. To run the websocket server, call one of the server's ListenAndServe methods:
 
-- [`ListenAndServe`](https://godoc.org/github.com/ohyo-io/wampire/router#WebsocketServer.ListenAndServe)
-- [`ListenAndServeTLS`](https://godoc.org/github.com/ohyo-io/wampire/router#WebsocketServer.ListenAndServeTLS)
+- [`ListenAndServe`](https://docs.rs/wampire/0.1.1/wampire/router#WebsocketServer.ListenAndServe)
+- [`ListenAndServeTLS`](https://docs.rs/wampire/0.1.1/wampire/router#WebsocketServer.ListenAndServeTLS)
 
 Or, use the various ListenAndServe functions provided by net/http. This works because WebsocketServer implements the http.Handler interface.  For example:
 

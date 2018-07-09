@@ -8,7 +8,7 @@
 
 ## Status
 Documentation for the wampire project is currently expanding to include more reference material, 
-examples, and operational information.  [API documentation](https://godoc.org/github.com/ohyo-io/wampire) 
+examples, and operational information.  [API documentation](https://docs.rs/wampire/0.1.1/wampire/) 
 is relatively complete as that is maintained as part of the code.
   
 ## Contribution to Documentation

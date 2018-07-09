@@ -9,7 +9,7 @@ in the WAMP specification.
 [Client Authentication](http://wamp-proto.org/static/rfc/draft-oberstet-hybi-crossbar-wamp.html#authentication) is 
 described in the WAMP specification.  Wampire defines a general client authentication interface and challenge-response 
 interface, which allows developers to build any necessary authentication mechanisms, and for wampire to use then 
-through these [interfaces](https://godoc.org/github.com/ohyo-io/wampire/auth).
+through these [interfaces](https://docs.rs/wampire/0.1.1/wampire/auth).
 
 # Authorization
 

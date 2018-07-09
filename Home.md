@@ -1,16 +1,14 @@
-Welcome to the wampire wiki!
+# Online Technical Documentation
+**WAMP Router Library, Client Library, and Router Service**
 <p align="center">
     <img src="https://raw.githubusercontent.com/wiki/ohyo-io/wampire/images/logo_wampire.png" alt="Wampire logo" width="256" />
 </p>
-
-# Online Technical Documentation
-**WAMP Router Library, Client Library, and Router Service**
 
 # Why Wampire - another WAMP implementation
 
 Rust is used increasingly for building distributed systems, web and micro-service infrastructure.  
 All of these frequently need a communication system that WAMP is ideally suited for.  
-So, a full-featured Go implementation of WAMP that provides both router and client libraries is called for.
+So, a full-featured Rust implementation of WAMP that provides both router and client libraries is called for.
 The implementation must be reliable, have good performance characteristics, and provide highly usable APIs. 
 Wampire strives to be the Rust implementation of WAMP that accomplishes all of these goals, 
 and is actively supported and maintained for continued improvement wherever possible.   
@@ -37,7 +35,10 @@ Using a Wampire client with a Wampire router allows all Wampire features and fun
 ## Router Library
 The router library can be used to build custom WAMP routers or to embed a WAMP router in an application.
 The router code is located in the project root directory, and is imported into your project by 
-`import "github.com/ohyo-io/wampire"`.  
+```toml
+[dependencies]
+wampire = "0.1"
+``` 
 See the [Router Library](https://github.com/ohyo-io/wampire/wiki/Router-Library) for a walk-through of 
 creating a WAMP server that can be part of your application.
 

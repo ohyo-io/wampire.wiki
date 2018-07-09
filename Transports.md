@@ -1,6 +1,4 @@
 # API Reference
-[![GoDoc](https://godoc.org/github.com/ohyo-io/wampire?status.svg)](https://godoc.org/github.com/ohyo-io/wampire/transport)
-
 Any combination of clients, using different transports and serializations, can all communicate with each other 
 through the same wampire router.
 
@@ -19,7 +17,7 @@ For all transports except the local transport, [TLS](https://en.wikipedia.org/wi
 
 ## Websocket Transport
 
-Wampire uses the [Gorilla WebSocket](https://github.com/gorilla/websocket) package as its websocket implementation.
+Wampire uses the [serde-rs](https://github.com/serde-rs/serde) package as serialization framework for Rust.
 
 ## RawSocket Transport
 

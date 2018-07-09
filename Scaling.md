@@ -44,6 +44,11 @@ The allows a single application to scale up by creating as many separate concurr
 
 Application components can also be spread across multiple machines, all connecting to the same router.  This allows applications to scale-out and utilize the resources of multiple machines.
 
-# The Go advantage
+# The Rust advantage
 
-Wampire is written in [Go](https://golang.org/doc/). Go was designed with concurrency and scalability in mind, and is able to run thousands of concurrent routines, across all available cores, within a single process.  It is not necessary to run separate processes to take advantage of multiple cores.  This allows a single router or single client application to be able to scale-up and fully utilize the machine is it running on.
+Wampire is written in [Rust](https://www.rust-lang.org/en-US/). 
+Rust was designed with concurrency and scalability in mind, and is able to run thousands of concurrent routines, 
+across all available cores, within a single process.  
+It is not necessary to run separate processes to take advantage of multiple cores.  
+This allows a single router or single client application to be able to scale-up and 
+fully utilize the machine is it running on.

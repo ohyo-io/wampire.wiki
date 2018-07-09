@@ -6,14 +6,13 @@ To get started using wampire as a stand-alone service, without writing any code,
 4. [Run](https://github.com/ohyo-io/wampire/wiki/Getting-Started#run-the-router) the `wampire` router service.
 
 ## Install the wampire package
-```
-go get github.com/ohyo-io/wampire
+```bash
+git clone https://github.com/ohyo-io/wampire.git
 ```
 
 ## Build the Router
-```
-cd wampire
-go build
+```bash
+cd wampire && cargo build
 ```
 
 ## Configure the Router
@@ -63,7 +62,8 @@ Automatic creation of realms is enabled by specifying a `realm_template` in the 
 ```
 
 ## Run the Router
-```
+Binaries located in `target/debug` or `target/release` folder.
+```bash
 ./wampire
 ```
 
@@ -101,14 +101,15 @@ type Config struct {
     // File to write log data to.  If not specified, log to stdout.             
     LogPath string `json:"log_path"`
     // Router configuration parameters.                                         
-    // See https://godoc.org/github.com/ohyo-io/wampire#RouterConfig            
+    // See https://docs.rs/wampire/0.1.1/wampire/#RouterConfig            
     Router wampire.RouterConfig
 }
 ```
 
 Note: All boolean values default to `false` if not specified.
 
-Within the `"router"` section of the config, the value `"realms"` is a list of realms to be configured on the router.  Each realm in the list has the form:
+Within the `"router"` section of the config, the value `"realms"` is a list of realms to be configured on the router.  
+Each realm in the list has the form:
 
 ```json
 {
