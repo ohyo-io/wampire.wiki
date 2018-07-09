@@ -22,45 +22,5 @@ interceptor of messages that can change their content and/or change the sending 
 This functionality may be used to set values in the session upon encountering certain messages sent by that session.
 
 ## Example
-```go
-// Create type that implements Authorizer interface.
-type testAuthz struct{}
-
-func (a *testAuthz) Authorize(sess *wamp.Session, msg wamp.Message) (bool, erro\
-r) {
-    // If this is not a subscribe message, then allow it through.
-    m, ok := msg.(*wamp.Subscribe)
-    if !ok {
-        return true, nil
-    }
-    switch m.Topic {
-    case "stocks.amex":
-        // Use correct topic: translate AMEX to NYSE.
-        m.Topic = "stocks.nyse"
-        // Add note to session.
-        wamp.SetOption(sess.Details, "Using old exchnage name", "amex")
-    case "stock.lse":
-        // Only Elizabeth is authorized to subscribe to stock.lse.
-        if wamp.OptionString(sess.Details, "authid") != "Elizabeth" {
-            return false, nil
-        }
-    }
-    return true, nil
-}
-
-// Create router instance with realm that uses authorizer.                                                  
-routerConfig := &router.RouterConfig{
-    RealmConfigs: []*router.RealmConfig{
-        {
-            URI:              wamp.URI("example.authz"),
-            AnonymousAuth:    true,
-            Authorizer:       &testAuthz{},
-        },
-    },
-}
-nxr, err = router.NewRouter(routerConfig, nil)
-if err != nil {
-    panic(err)
-}
-defer nxr.Close()
+```rust
 ```

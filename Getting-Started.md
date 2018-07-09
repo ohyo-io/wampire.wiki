@@ -75,35 +75,7 @@ If the config file is not in `./etc/wampire.json`, then use the `-c` flag and gi
 ## Configuration Details
 
 The configuration file is loaded into the following structure:
-```go
-type Config struct {
-    // Websocket configuration parameters.                                      
-    WebSocket struct {
-        // String form of address (example, "192.0.2.1:25", "[2001:db8::1]:80")
-        Address string `json:"address"`
-        // Files containing a certificate and matching private key.             
-        CertFile string `json:"cert_file"`
-        KeyFile  string `json:"key_file"`
-    }
-
-    // RawSocket configuration parameters.                                      
-    RawSocket struct {
-        // String form of address (example, "192.0.2.1:25", "[2001:db8::1]:80")
-        TCPAddress string `json:"tcp_address"`
-        // TCP keepalive interval.  Set to 0 to disable.                        
-        TCPKeepAliveInterval time.Duration `json:"tcp_keepalive_interval"`
-        // Path to Unix domain socket.                                          
-        UnixAddress string `json:"unix_address"`
-        // Maximum message length server can receive. Default = 16M.            
-        MaxMsgLen int `json:"max_msg_len"`
-    }
-
-    // File to write log data to.  If not specified, log to stdout.             
-    LogPath string `json:"log_path"`
-    // Router configuration parameters.                                         
-    // See https://docs.rs/wampire/0.1.1/wampire/#RouterConfig            
-    Router wampire.RouterConfig
-}
+```rust
 ```
 
 Note: All boolean values default to `false` if not specified.
